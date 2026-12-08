@@ -113,13 +113,22 @@ No more Steam or Epic windows hijacking your screen while a game updates. Shelf 
 
 ---
 
-### 5. Lightweight by Design (`~0%` Idle CPU)
+### 5. Statistics
 
-No looping animations, no background web trackers, and zero idle timers. Shelf sits near `0%` CPU while you're in a match or away from the window.
+<div align="center">
 
-<p align="center">
-  <img src="media/usage.jpg" alt="Shelf ~0% idle CPU resource usage" width="680" />
-</p>
+| Metric | Shelf |
+| :--- | :--- |
+| **Supported PC Storefronts** | **11** *(Steam, Epic, Xbox, GOG, Ubisoft, EA, Battle.net, Riot, Rockstar, Amazon, itch.io)* + **any `.exe`** |
+| **Idle CPU Usage** | **`~0%`** *(no looping animations or idle timers)* |
+| **Overlay HUD Looks** | **2** *(Frameless Ghost & OLED Razor)* |
+| **Per-App Audio Mixer Channels** | **4** *(Game, Discord/Voice, Spotify/Media, Master)* + **1-click output switch** |
+| **Live Now Playing Refresh** | **`~0.1–0.3s`** while HUD is held open · **off** when closed |
+| **Static Crosshair Overhead** | **`0%` CPU** *(32×32 static, pixel-centered at any DPI)* |
+| **Clean Snap Capture** | **`~0.5s`** off-thread PNG save *(instant shutter feedback)* |
+| **Account / Telemetry Required** | **`0`** *(100% local on Windows 10 & 11)* |
+
+</div>
 
 ---
 
