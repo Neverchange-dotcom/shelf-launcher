@@ -6,7 +6,7 @@ labels: bug
 ---
 
 **Shelf version**
-(Find in Settings › About, e.g. 1.3.5)
+(Find in Settings › About, e.g. 1.8.1)
 
 **Windows version**
 (e.g. Windows 11 24H2)

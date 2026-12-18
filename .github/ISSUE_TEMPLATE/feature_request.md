@@ -9,4 +9,4 @@ labels: enhancement
 Describe the feature and why it helps your PC gaming setup.
 
 **Where would it fit?**
-(e.g. Library, Download Island, Alt+S In-Game Overlay, Settings)
+(e.g. Library, Apps, Download Island, Alt+S In-Game Overlay, Settings, Shelf for Venues)
