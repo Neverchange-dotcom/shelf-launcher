@@ -2,6 +2,36 @@
 
 All notable public releases of **Shelf** ([shelflauncher.app](https://shelflauncher.app/)).
 
+## [2.0.0] — 2026-12-30
+Shelf is out of beta.
+- **A New Home With Tom:** Shelf opens on your last game with your week beside it, and widgets you can move around. Tom picks a game for your mood, and you can dress him up. The old look is in Settings › App › Look.
+- **Leaderboard:** Earn achievements and points, and unlock new looks for Tom, name plates and colors. Some achievements are secret.
+- **Clips:** `F8` saves the last 30 or 60 seconds as a video. With voice turned on, “Tom, clip that” does the same.
+- **Overlay Everywhere:** `Alt+S` opens a new wheel around Tom, and the shortcuts also work without a game. Turn this off in Settings › Overlay.
+- **Games Without a Store:** Shelf finds Roblox, Minecraft, Genshin Impact, Escape from Tarkov, War Thunder and more.
+- **Your Own Artwork:** Change a game's cover, background and logo, with SteamGridDB or your own pictures.
+- **Shelf Replay:** Your month or year in games, with pages you can save as pictures.
+- **Search and Views:** `Ctrl+K` finds games and apps, and the library can be a grid, a list or a cinema.
+
+## [1.11.0] — 2026-12-21
+- **Paper:** A lighter look you can pick, made to use much less of your PC.
+- **Founders Wall:** A numbered dot for each of the first 1,000 people who make one, with a studio to style your card.
+- **More Ways to Sign In:** Microsoft and Twitch.
+
+## [1.10.0] — 2026-12-19
+- **Clear Covers:** Installed games have clear covers. Dots mean a game isn't installed yet.
+- **New Opening and Sign-In:** A ball of lights opens Shelf, and a snake on it grows as you type.
+- **Discord and Roadmap Buttons:** Join other players or vote on what comes next, right from Settings.
+
+## [1.9.0] — 2026-12-18
+- **Controller Mode:** Browse, search and play from the couch with a gamepad.
+- **Better Storage Map:** Games by size on each drive, with shared folders counted once.
+- **Diagnostics Report:** Read what a support file contains before you save it.
+
+## [1.8.2] — 2026-12-17
+- **Automatic Updates:** Shelf updates itself in the background.
+- **Quick Setup:** Pick the main settings the first time you open Shelf.
+
 ## [1.8.1] — 2026-12-17
 - **Sharper Dot-Matrix Design:** A crisper dot-matrix look across Shelf.
 - **Google Account Selection:** Signing in with Google now lets you pick which Google account to use.
